@@ -10,7 +10,7 @@ The two models were built in Project 1:
 - EKG: 1D convolutional neural network on PTB-XL 12-lead, 10-second EKGs.
   Predicts MI on EKG. Test AUC 0.923.
 
-This demo combines both risk scores to asisgn chest pain patients' triage.
+This demo combines both risk scores to assign chest pain patients' triage.
 
 1. Running the demo
 Open triage.html in any web browser. patients.js must be in the same folder.
