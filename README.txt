@@ -1,4 +1,4 @@
-Chest pain triage stakeholder interface
+Project 2: chest pain triage stakeholder interface
 
 This is a simulated interface for chest pain triage in the emergency room developed in
 Claude Code. When a chest pain complaint is entered in a patient's chart, two separate 
